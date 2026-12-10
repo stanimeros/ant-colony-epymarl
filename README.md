@@ -168,3 +168,8 @@ To **stop** training without deleting checkpoints or W&B history, kill the `main
 
 - **Ant environment** — this repository  
 - **Training framework** — [EPyMARL](https://github.com/uoe-agents/epymarl) (Apache 2.0), installed by `setup.sh`
+
+## License
+
+MIT for the code in this repository. Files under `epymarl-patches/` modify EPyMARL and stay under its
+[Apache 2.0 license](https://github.com/uoe-agents/epymarl/blob/main/LICENSE).
