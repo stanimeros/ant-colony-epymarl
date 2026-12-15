@@ -11,7 +11,7 @@ reinforcement learning (MAPPO on [EPyMARL](https://github.com/uoe-agents/epymarl
 
 ## The idea
 
-- Food appears at random on a grid with some walls; the nest is in the middle.
+- Food appears at random on a grid with some walls; the nest is at the bottom centre.
 - Each ant only senses what a real ant could: a 3×3 patch around it (walls, food, pheromone), whether it's carrying
   food, and a sense of the way home built from its own steps. No map, no coordinates.
 - Ants move in 4 directions or stay. Picking up food, dropping pheromone and delivering to the nest happen automatically.
